@@ -1,0 +1,20 @@
+# Compiled C++ binaries
+build_deliverables
+check_traces
+debug_ovh
+optimize_debug
+optimize_designs
+robustness_check
+sim_design
+sweep_kr
+verify_candidates
+*.o
+*.out
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+.DS_Store
